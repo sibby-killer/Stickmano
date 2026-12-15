@@ -1,0 +1,9 @@
+# Sources, provenance and limits
+
+1. Jake Trinder, [The Most Valuable YouTube Training You'll Ever Watch](https://www.youtube.com/watch?v=Ar2DXQorEm4). We used the public description and available transcript excerpt; the video emphasizes researching viewer demand rather than guessing. His performance and earnings claims are his own and have not been independently verified here.
+2. [Video Highlight's summary of the same training](https://videohighlight.com/v/Ar2DXQorEm4): secondary summary of depth-first search, packaging, audience satisfaction, conversion and post-publication diagnosis. A summary may omit nuance or mis-transcribe names; consult the original video.
+3. Jake Van Clief, [Stop Building AI Agents. One Folder Helped Me Make $753,000 in 3 Months](https://www.youtube.com/watch?v=KLRIjQHptxo): public description and available transcript excerpt inform folder-based organization, not YouTube growth claims.
+4. [ICM Architect README](https://github.com/RinDig/icm-architect): independent public description of sequence, shelf, catalog and walk tests.
+5. [Greenroom for YouTube](https://github.com/VajraM-dev/greenroom-for-youtube): an independent MIT-licensed project inspired by the same Trinder talk. Its high-level list was used as a cross-check; this kit contains no plugin code, does not require or install it, and is not associated with its authors.
+
+The templates, safety checks, metrics cautions, optional calculator and Shorts adaptations in this kit are our additions. The video's business-focused long-form recommendations may not transfer unchanged to Shorts, to a new channel or to non-commercial goals. Earnings and virality are never guaranteed. No complete transcript/video is bundled; visit the original link for the full context. Accessed in this session; source pages may change.

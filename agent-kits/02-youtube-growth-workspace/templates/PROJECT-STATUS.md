@@ -1,0 +1,15 @@
+# Project status
+- Project / narrow niche / intended viewer:
+- Platform and format:
+- User objective:
+- Last updated:
+- Current stage and status:
+- Decisions explicitly approved:
+- Research source files and retrieval date:
+- Key observations vs unverified hypotheses:
+- Evidence gaps / blocked tools:
+- Approved topic / package / script (paths):
+- Asset rights / production limitations:
+- Current output files (retain older versions):
+- Checks actually run and results:
+- Next action and approval required:

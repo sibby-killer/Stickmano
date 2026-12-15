@@ -1,0 +1,256 @@
+{
+ "duration": 47.36,
+ "frames30": 1421,
+ "source": "silence-align (cost 1.84)",
+ "segments": [
+  [
+   0.0,
+   2.644036
+  ],
+  [
+   3.08102,
+   4.703719
+  ],
+  [
+   5.119887,
+   8.973651
+  ],
+  [
+   9.397098,
+   10.051338
+  ],
+  [
+   10.342041,
+   11.253061
+  ],
+  [
+   11.590249,
+   13.122789
+  ],
+  [
+   13.358662,
+   15.449728
+  ],
+  [
+   15.666893,
+   17.103968
+  ],
+  [
+   17.451497,
+   18.206984
+  ],
+  [
+   18.330499,
+   18.568163
+  ],
+  [
+   18.885238,
+   20.597778
+  ],
+  [
+   20.845261,
+   21.419932
+  ],
+  [
+   21.57678,
+   23.861497
+  ],
+  [
+   24.048503,
+   24.981859
+  ],
+  [
+   25.391406,
+   26.335147
+  ],
+  [
+   26.616463,
+   28.074082
+  ],
+  [
+   28.348866,
+   31.533197
+  ],
+  [
+   31.820113,
+   32.366349
+  ],
+  [
+   32.673447,
+   33.669002
+  ],
+  [
+   34.14068,
+   34.737415
+  ],
+  [
+   35.018707,
+   35.754535
+  ],
+  [
+   36.102721,
+   38.208005
+  ],
+  [
+   38.642925,
+   39.947506
+  ],
+  [
+   40.402789,
+   41.510839
+  ],
+  [
+   41.980272,
+   42.817098
+  ],
+  [
+   43.169342,
+   44.149297
+  ],
+  [
+   44.455488,
+   45.670068
+  ],
+  [
+   46.189456,
+   47.115964
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "This tiny task ruined his entire day.",
+   "s": 0.0,
+   "e": 2.644
+  },
+  {
+   "text": "And it only needed five minutes.",
+   "s": 3.081,
+   "e": 4.704
+  },
+  {
+   "text": "In the morning, he sat down, ready to finally answer that one message.",
+   "s": 5.12,
+   "e": 8.974
+  },
+  {
+   "text": "But first,",
+   "s": 9.397,
+   "e": 10.051
+  },
+  {
+   "text": "he needed coffee.",
+   "s": 10.342,
+   "e": 11.253
+  },
+  {
+   "text": "Then the perfect playlist.",
+   "s": 11.59,
+   "e": 13.123
+  },
+  {
+   "text": "Then just one quick video.",
+   "s": 13.359,
+   "e": 15.45
+  },
+  {
+   "text": "One video became twelve.",
+   "s": 15.667,
+   "e": 17.104
+  },
+  {
+   "text": "The message sat there,",
+   "s": 17.451,
+   "e": 18.568
+  },
+  {
+   "text": "getting scarier every minute.",
+   "s": 18.885,
+   "e": 20.598
+  },
+  {
+   "text": "By lunch,",
+   "s": 20.845,
+   "e": 21.42
+  },
+  {
+   "text": "his imagination had turned it into a giant,",
+   "s": 21.577,
+   "e": 23.861
+  },
+  {
+   "text": "angry monster.",
+   "s": 24.049,
+   "e": 24.982
+  },
+  {
+   "text": "He cleaned his room.",
+   "s": 25.391,
+   "e": 26.335
+  },
+  {
+   "text": "He reorganized his desk.",
+   "s": 26.616,
+   "e": 28.074
+  },
+  {
+   "text": "He even watched a video about how to stop procrastinating.",
+   "s": 28.349,
+   "e": 31.533
+  },
+  {
+   "text": "Still,",
+   "s": 31.82,
+   "e": 32.366
+  },
+  {
+   "text": "the monster grew.",
+   "s": 32.673,
+   "e": 33.669
+  },
+  {
+   "text": "Finally,",
+   "s": 34.141,
+   "e": 34.737
+  },
+  {
+   "text": "exhausted,",
+   "s": 35.019,
+   "e": 35.755
+  },
+  {
+   "text": "he opened the message and typed his reply.",
+   "s": 36.103,
+   "e": 38.208
+  },
+  {
+   "text": "It took thirty seconds.",
+   "s": 38.643,
+   "e": 39.948
+  },
+  {
+   "text": "The monster vanished.",
+   "s": 40.403,
+   "e": 41.511
+  },
+  {
+   "text": "He leaned back,",
+   "s": 41.98,
+   "e": 42.817
+  },
+  {
+   "text": "proud of himself.",
+   "s": 43.169,
+   "e": 44.149
+  },
+  {
+   "text": "Then his phone buzzed.",
+   "s": 44.455,
+   "e": 45.67
+  },
+  {
+   "text": "Another message.",
+   "s": 46.189,
+   "e": 47.116
+  }
+ ]
+}

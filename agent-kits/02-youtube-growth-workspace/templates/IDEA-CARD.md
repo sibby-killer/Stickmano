@@ -1,0 +1,11 @@
+# [Working title / question]
+- Micro-niche / viewer / desired outcome:
+- Hypothesis and original twist:
+- Actual evidence (video URL, date, format, age, views, channel median, sample size):
+- Weak or contrary examples and limitations:
+- Observed pattern vs why it might work (hypothesis):
+- Truth status / factual verification sources:
+- Viewer promise / fulfillment criteria:
+- Platform-specific opening / packaging:
+- Visual storytelling and production feasibility:
+- Risk / decision / approval:

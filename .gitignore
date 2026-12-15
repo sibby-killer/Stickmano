@@ -1,0 +1,27 @@
+.venv/
+google_drive/
+production/engine/node_modules/
+production/frames/
+production/ref-stills/
+production/*.wav
+production/kit-reference.jpg
+production/kit-src/
+production/redo/node_modules/
+production/redo/bin/
+production/redo/frames/
+production/redo/stills/
+production/redo/out/
+production/redo/*.wav
+production/redo/voice.mp3
+production/redo/web/lib/three.module.js
+production/finance/node_modules
+production/finance/bin
+production/finance/frames/
+production/finance/stills/
+production/finance/out/
+production/finance/*.wav
+production/finance/web/lib/three.module.js
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]

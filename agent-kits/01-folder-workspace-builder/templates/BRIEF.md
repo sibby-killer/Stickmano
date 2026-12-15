@@ -1,0 +1,13 @@
+# Project brief
+- Objective and deliverable:
+- Intended user and audience:
+- Success criteria / examples:
+- Available inputs and source of truth:
+- Workflow and recurrent decisions:
+- Constraints / must not do:
+- Permissions, sensitivity and retention:
+- Tool capabilities / operating environment:
+- Facts:
+- Assumptions to confirm:
+- Open questions:
+- Approved by / date:

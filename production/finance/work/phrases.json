@@ -1,0 +1,219 @@
+{
+ "duration": 45.191837,
+ "frames30": 1356,
+ "source": "silence-align (cost 1.87)",
+ "segments": [
+  [
+   0.0,
+   1.235329
+  ],
+  [
+   1.365442,
+   2.214263
+  ],
+  [
+   2.386168,
+   3.867778
+  ],
+  [
+   4.114875,
+   8.763016
+  ],
+  [
+   8.942245,
+   10.395692
+  ],
+  [
+   10.603696,
+   12.165465
+  ],
+  [
+   12.684807,
+   14.949864
+  ],
+  [
+   15.243084,
+   16.467256
+  ],
+  [
+   16.780612,
+   17.610227
+  ],
+  [
+   17.956757,
+   18.895578
+  ],
+  [
+   19.120113,
+   21.399955
+  ],
+  [
+   21.704966,
+   22.92932
+  ],
+  [
+   23.238776,
+   23.969887
+  ],
+  [
+   24.258186,
+   24.775556
+  ],
+  [
+   24.935669,
+   25.854671
+  ],
+  [
+   26.119637,
+   26.963356
+  ],
+  [
+   27.149478,
+   29.294898
+  ],
+  [
+   29.543923,
+   31.761293
+  ],
+  [
+   32.027324,
+   32.998821
+  ],
+  [
+   33.351066,
+   35.815374
+  ],
+  [
+   36.037642,
+   37.568753
+  ],
+  [
+   37.754399,
+   40.003061
+  ],
+  [
+   40.226644,
+   41.707574
+  ],
+  [
+   42.083311,
+   43.238594
+  ],
+  [
+   43.580635,
+   45.019365
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "What if you paid your debt every month,",
+   "s": 0.0,
+   "e": 2.214
+  },
+  {
+   "text": "but it never got smaller?",
+   "s": 2.386,
+   "e": 3.868
+  },
+  {
+   "text": "Imagine you owe one thousand dollars on a card charging twenty four percent a year.",
+   "s": 4.115,
+   "e": 8.763
+  },
+  {
+   "text": "For this simplified example,",
+   "s": 8.942,
+   "e": 10.396
+  },
+  {
+   "text": "interest is added monthly,",
+   "s": 10.604,
+   "e": 12.165
+  },
+  {
+   "text": "and you make a fixed twenty dollar payment.",
+   "s": 12.685,
+   "e": 14.95
+  },
+  {
+   "text": "No new purchases.",
+   "s": 15.243,
+   "e": 16.467
+  },
+  {
+   "text": "No fees.",
+   "s": 16.781,
+   "e": 17.61
+  },
+  {
+   "text": "In the first month,",
+   "s": 17.957,
+   "e": 18.896
+  },
+  {
+   "text": "roughly twenty dollars in interest appears.",
+   "s": 19.12,
+   "e": 21.4
+  },
+  {
+   "text": "You pay twenty dollars.",
+   "s": 21.705,
+   "e": 22.929
+  },
+  {
+   "text": "Your balance?",
+   "s": 23.239,
+   "e": 23.97
+  },
+  {
+   "text": "Still one thousand.",
+   "s": 24.258,
+   "e": 25.855
+  },
+  {
+   "text": "A year later,",
+   "s": 26.12,
+   "e": 26.963
+  },
+  {
+   "text": "you've paid two hundred and forty dollars,",
+   "s": 27.149,
+   "e": 29.295
+  },
+  {
+   "text": "but you still owe the original thousand.",
+   "s": 29.544,
+   "e": 31.761
+  },
+  {
+   "text": "Here's the twist:",
+   "s": 32.027,
+   "e": 32.999
+  },
+  {
+   "text": "paying on time and paying the debt down aren't always the same thing.",
+   "s": 33.351,
+   "e": 37.569
+  },
+  {
+   "text": "Real cards calculate interest differently,",
+   "s": 37.754,
+   "e": 40.003
+  },
+  {
+   "text": "and minimum payments vary.",
+   "s": 40.227,
+   "e": 41.708
+  },
+  {
+   "text": "Check your own statement.",
+   "s": 42.083,
+   "e": 43.239
+  },
+  {
+   "text": "Would you have spotted this?",
+   "s": 43.581,
+   "e": 45.019
+  }
+ ]
+}

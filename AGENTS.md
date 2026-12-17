@@ -4,7 +4,7 @@ Start with `README.md` for the repository map and `.agents/README.md` for the in
 
 ## Active project: animated programming education
 
-Read `production/teaching-cpp/README.md` and `production/teaching-cpp/lesson-00-02/PLAN.md`. The user wants a teaching site and original long-form animated lessons using `3D-Styles-Pack/stickman-3d-style`, with an expressive recurring character and real code demonstrations. The first demo starts with programs and programming languages, corresponding to LearnCpp lesson 0.2. The user confirmed C++ as the language.
+Read `.agents/skills/cpp-3d-documentary/SKILL.md` and `production/teaching-cpp/documentary-00-02/work/PLAN.md` first for the user's latest stricter video directions. The user wants a 1920×1080, 30-fps, long-form C++ lesson using their supplied lesson 0.2 text, a flat 2D character in moving multi-zone 3D environments, diegetic props and no browser or slide-style panels. The earlier prototype does not meet these requirements. Preserve the source text locally, keep references and attribution, and report frame progress during rendering. The user confirmed C++ as the language.
 
 - Analyze actual references and prompts, separating observations from uncertain inferences. The user supplied the Alan Becker video; see the sampled-frame observations and limitations in `production/teaching-cpp/lesson-00-02/reference-analysis/observations.md`.
 - Use LearnCpp as a conceptual reference, not a source of text/diagrams to copy and rebrand without rights. Create original teaching, visuals, code and brand.

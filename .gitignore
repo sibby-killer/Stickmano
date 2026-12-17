@@ -30,3 +30,9 @@ production/pixel-quartz/silent.mp4
 production/pixel-quartz/music.wav
 production/teaching-cpp/**/silent.mp4
 production/teaching-cpp/**/narration.m4a
+
+# Supplied reference text and local rendering intermediates
+production/teaching-cpp/documentary-00-02/work/user-supplied-source.txt
+production/teaching-cpp/documentary-00-02/render-cache/
+
+production/teaching-cpp/documentary-00-02/work/test-silent.mp4

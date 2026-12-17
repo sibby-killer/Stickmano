@@ -25,3 +25,8 @@ production/finance/web/lib/three.module.js
 # Python bytecode caches
 __pycache__/
 *.py[cod]
+production/pixel-quartz/node_modules/
+production/pixel-quartz/silent.mp4
+production/pixel-quartz/music.wav
+production/teaching-cpp/**/silent.mp4
+production/teaching-cpp/**/narration.m4a
